@@ -17,6 +17,12 @@ function getNotes() {
   });
 }
 
+/** Silently warm up highlights JSON in background without blocking UI. */
+export function prefetchBookNotes() {
+  if (cached || pending) return;
+  void getNotes().catch(() => {});
+}
+
 export function useBookNotes() {
   const [notes, setNotes] = useState(cached);
   const [failed, setFailed] = useState(false);

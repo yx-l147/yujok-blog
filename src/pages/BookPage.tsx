@@ -1,7 +1,6 @@
 import { Link, bookCover, changeView, historyChoice } from '../components/layout/motion';
-import { WithBookNotes } from '../data/useBookNotes';
-import type { BookNote } from '../types/blog';
-import { useMemo, useState } from 'react';
+import { useBookNotes } from '../data/useBookNotes';
+import { useEffect, useMemo, useState } from 'react';
 import {
   bookReviews,
   books,
@@ -22,12 +21,21 @@ function cleanHighlightText(raw: string): string {
 }
 
 export function BookPage() {
-  return <WithBookNotes>{notes => <LibraryView bookNotes={notes} />}</WithBookNotes>;
+  const { notes, status, failed } = useBookNotes();
+  return <LibraryView bookNotes={notes ?? []} notesLoading={!notes && !failed} notesStatus={status} />;
 }
 
 const useLibraryStage = historyChoice<'spotlight' | 'babel' | 'observatory'>('spotlight');
 
-function LibraryView({ bookNotes }: { bookNotes: BookNote[] }) {
+function LibraryView({
+  bookNotes,
+  notesLoading,
+  notesStatus,
+}: {
+  bookNotes: ReturnType<typeof useBookNotes>['notes'] extends (infer T)[] | undefined ? T[] : never;
+  notesLoading: boolean;
+  notesStatus: React.ReactNode;
+}) {
   const [statusFilter, setStatusFilter] = useState<'all' | 'reading' | 'finished' | 'wishlist' | 'reviewed'>('all');
   const [catFilter, setCatFilter] = useState<string>('all');
   const [sortBy, setSortBy] = useState<'default' | 'readTime' | 'progress' | 'notes'>('default');
@@ -58,6 +66,13 @@ function LibraryView({ bookNotes }: { bookNotes: BookNote[] }) {
   const [quoteIdx, setQuoteIdx] = useState<number>(() =>
     curatedQuotes.length > 1 ? Math.floor(Math.random() * curatedQuotes.length) : 0
   );
+
+  // Pick a fresh random quote as soon as background highlights finish arriving
+  useEffect(() => {
+    if (curatedQuotes.length > 1) {
+      setQuoteIdx(Math.floor(Math.random() * curatedQuotes.length));
+    }
+  }, [curatedQuotes.length]);
 
   const pickNextRandomQuote = () => {
     if (curatedQuotes.length <= 1) return;
@@ -441,7 +456,12 @@ function LibraryView({ bookNotes }: { bookNotes: BookNote[] }) {
         </div>
       )}
 
-      {/* Open Literary Highlights Marginalia (Random Cross-Book Shuffle) */}
+      {/* Open Literary Highlights Marginalia (Non-blocking, Random Cross-Book Shuffle) */}
+      {notesLoading && (
+        <section style={{ borderTop: '1px solid var(--line)', paddingTop: 28, color: 'var(--ink-3)', fontSize: 13 }}>
+          {notesStatus}
+        </section>
+      )}
       {bookNotes.length > 0 && (
         <section style={{ borderTop: '1px solid var(--line)', paddingTop: 32 }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', flexWrap: 'wrap', gap: 14, marginBottom: 24 }}>

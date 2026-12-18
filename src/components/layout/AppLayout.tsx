@@ -4,6 +4,7 @@ import { NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router-do
 import { NAV_ITEMS, siteConfig } from '../../config';
 import { useBlogStore } from '../../features/progress/useBlogStore';
 import { chamberEngine } from '../../features/audio/chamberEngine';
+import { prefetchBookNotes } from '../../data/useBookNotes';
 import { MusicPlayer } from './MusicPlayer';
 import { SearchModal } from './SearchModal';
 
@@ -77,6 +78,9 @@ export function AppLayout() {
                 end={item.to === '/'}
                 title={`${item.title} (${item.ratio})`}
                 className={({ isActive }) => `nav-key ${isActive ? 'active' : ''}`}
+                onPointerEnter={() => {
+                  if (item.to === '/book') prefetchBookNotes();
+                }}
                 onClick={() => {
                   if (navHarmonicOn) {
                     chamberEngine.playIntervalChime(item.pq[0], item.pq[1], 261.63);
