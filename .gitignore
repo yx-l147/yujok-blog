@@ -1,0 +1,63 @@
+# build output
+dist/
+
+# Claude Code session data（含 .env.local 等敏感信息）
+.claude/
+
+# generated types
+.astro/
+.docs/
+
+# dependencies
+node_modules/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# environment variables
+.env
+.env.*
+!.env.example
+.env.production
+.env.local
+
+# 隐私数据：微信读书拉取中间产物（含账号画像，禁止提交）
+# 例外：shelf.json 为书架展示数据，本就公开渲染在博客上，允许提交（私密书已源头过滤）
+src/data/weread/*
+!src/data/weread/shelf.json
+src/data/private/
+public/private-assets/
+
+# 调研/截图临时文件
+/tmp/
+jh-*.jpg
+jh-*.png
+*.tmp.json
+# 会话期间生成的调试截图/日志（如 .tmp-*.png、.tmp-devserver.*.log）
+.tmp-*
+# 开发服务器等运行日志
+*.log
+
+# oh-my-posh 终端缓存（误提交，与项目无关）
+omp.cache
+
+# macOS-specific files
+.DS_Store
+
+# Python bytecode（CI 运行 weread_cli 时可能生成）
+__pycache__/
+
+.vercel
+
+package-lock.json
+bun.lockb
+yarn.lock
+
+# ide
+.idea
+*.iml
+.obsidian/
+.pnpm-store/
