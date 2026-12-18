@@ -3,12 +3,14 @@
 封装 Agent API Gateway 调用，处理鉴权、版本上报、错误处理。
 """
 import os
+import sys
 import json
 import urllib.request
 import urllib.error
 
 GATEWAY_URL = "https://i.weread.qq.com/api/agent/gateway"
-SKILL_VERSION = "1.0.3"
+SKILL_VERSION = "1.0.4"
+_UPGRADE_WARNED = False
 
 
 class ApiError(Exception):
@@ -79,10 +81,15 @@ def call(api_name: str, **kwargs) -> dict:
             raise AuthError(errcode, errmsg, errlog)
         raise ApiError(errcode, errmsg, errlog)
 
-    # 检查升级
+    # 检查升级：仅在强制升级或无业务回包时抛错，否则只打印一次提示并继续使用本次有效回包
     if "upgrade_info" in result:
-        info = result["upgrade_info"]
-        raise ApiError(0, f"需要升级: {info.get('message', '')}")
+        global _UPGRADE_WARNED
+        info = result.pop("upgrade_info") or {}
+        if info.get("force") or info.get("force_upgrade") or (len(result) == 0):
+            raise ApiError(0, f"需要升级: {info.get('message', '')}")
+        if not _UPGRADE_WARNED:
+            _UPGRADE_WARNED = True
+            sys.stderr.write(f"[weread_cli] 升级提示（已继续处理本次数据）: {info.get('message', '')}\n")
 
     return result
 
