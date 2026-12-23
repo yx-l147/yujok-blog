@@ -1,6 +1,22 @@
 {
 	"books": [
 		{
+			"bookId": "3300203616",
+			"title": "哈萨比斯：谷歌AI之脑",
+			"author": "[英]塞巴斯蒂安·马拉比",
+			"cover": "https://cdn.weread.qq.com/weread/cover/39/cpplatform_jqgk7nc37gaswfdphj9hvj/t6_cpplatform_jqgk7nc37gaswfdphj9hvj1777450845.jpg",
+			"category": "经济理财-商业",
+			"finishReading": 0,
+			"readUpdateTime": 1798036853,
+			"updateTime": 1778036627,
+			"progress": 0,
+			"noteCount": 0,
+			"reviewCount": 0,
+			"bookmarkCount": 0,
+			"readTime": 0,
+			"tags": []
+		},
+		{
 			"bookId": "3300187091",
 			"title": "贫穷的本质：我们为什么摆脱不了贫穷（全新增订版）",
 			"author": "[美]阿比吉特·班纳吉  [法]埃斯特·迪弗洛",
@@ -55,7 +71,7 @@
 			"cover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
 			"category": "科学技术-工业技术",
 			"finishReading": 0,
-			"readUpdateTime": 1797695269,
+			"readUpdateTime": 1798037150,
 			"updateTime": 1789470284,
 			"progress": 0,
 			"noteCount": 0,
@@ -107,7 +123,7 @@
 			"updateTime": 1796005189,
 			"progress": 21,
 			"noteCount": 130,
-			"reviewCount": 1,
+			"reviewCount": 0,
 			"bookmarkCount": 20,
 			"readTime": 0,
 			"tags": [],
@@ -115,7 +131,7 @@
 			"publisher": "中信出版集团",
 			"translator": "赵灿",
 			"publicRating": 8.7,
-			"ratingCount": 46062,
+			"ratingCount": 46078,
 			"publishTime": "2022-05-01 00:00:00",
 			"isbn": "9787521741124",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=e1e32b00729fc94fe1e824d"
@@ -691,7 +707,7 @@
 			"publisher": "",
 			"translator": "程德",
 			"publicRating": 8.8,
-			"ratingCount": 688,
+			"ratingCount": 689,
 			"publishTime": "2025-09-01 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d5532920813aba58fg0163a2"
@@ -747,7 +763,7 @@
 			"publisher": "人民文学出版社",
 			"translator": "刘福堂",
 			"publicRating": 7.8,
-			"ratingCount": 10201,
+			"ratingCount": 10203,
 			"publishTime": "2018-11-01 00:00:00",
 			"isbn": "9787020145348",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d7d32d70722dd429d7d723d"
@@ -1155,7 +1171,7 @@
 			"publisher": "机械工业出版社",
 			"translator": "渠海霞",
 			"publicRating": 8.7,
-			"ratingCount": 172658,
+			"ratingCount": 172686,
 			"publishTime": "2017-05-01 00:00:00",
 			"isbn": "9787111495482",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=8b9329607186dc198b9bdab"
@@ -1323,7 +1339,7 @@
 			"publisher": "",
 			"translator": "",
 			"publicRating": 8.9,
-			"ratingCount": 1583,
+			"ratingCount": 1588,
 			"publishTime": "2025-06-12 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=719321d0813aba066g016eeb"
@@ -1411,7 +1427,7 @@
 			"publisher": "人民邮电出版社有限公司",
 			"translator": "覃立波  冯骁骋  刘乾",
 			"publicRating": 9,
-			"ratingCount": 354,
+			"ratingCount": 355,
 			"publishTime": "2025-04-01 00:00:00",
 			"isbn": "9787115666000",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=52e320c0813ab9edeg01750f"
@@ -1531,7 +1547,7 @@
 			"publisher": "",
 			"translator": "钟书峰",
 			"publicRating": 9.2,
-			"ratingCount": 822,
+			"ratingCount": 823,
 			"publishTime": "2026-03-17 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=a31321e0813abb40bg0199be"
@@ -1571,7 +1587,7 @@
 			"publisher": "中信出版集团",
 			"translator": "王一力",
 			"publicRating": 7.5,
-			"ratingCount": 6855,
+			"ratingCount": 6859,
 			"publishTime": "2019-06-01 00:00:00",
 			"isbn": "9787521704693",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=62a32c7071889fee62ad6ac"
@@ -1667,7 +1683,7 @@
 			"publisher": "上海译文出版社",
 			"translator": "董乐山",
 			"publicRating": 9.2,
-			"ratingCount": 7640,
+			"ratingCount": 7643,
 			"publishTime": "2009-06-01 00:00:00",
 			"isbn": "9787532747993",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=dde328c071860af6dde328f"
@@ -1907,7 +1923,7 @@
 			"publisher": "",
 			"translator": "",
 			"publicRating": 8.5,
-			"ratingCount": 4932,
+			"ratingCount": 4933,
 			"publishTime": "2018-01-01 00:00:00",
 			"isbn": "9787508081656",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=f9b32d30813ab82d5g015c99"
@@ -1947,7 +1963,7 @@
 			"publisher": "湖南文艺出版社",
 			"translator": "吴承瀚",
 			"publicRating": 8.4,
-			"ratingCount": 524,
+			"ratingCount": 525,
 			"publishTime": "2024-11-01 00:00:00",
 			"isbn": "9787572615269",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=84732e00813ab97a1g017c0e"
@@ -2339,7 +2355,7 @@
 			"publisher": "中国纺织出版社",
 			"translator": "",
 			"publicRating": 8.2,
-			"ratingCount": 750,
+			"ratingCount": 751,
 			"publishTime": "2025-03-21 00:00:00",
 			"isbn": "9787522925271",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=33132870813ab9fd0g016372"
@@ -2691,7 +2707,7 @@
 			"publisher": "人民邮电出版社有限公司",
 			"translator": "王伟平",
 			"publicRating": 8.7,
-			"ratingCount": 2864,
+			"ratingCount": 2868,
 			"publishTime": "2024-01-01 00:00:00",
 			"isbn": "9787115630216",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=16832420813ab90f3g019f92"
@@ -2898,7 +2914,7 @@
 			"intro": "雪莱是英国文学史上最有才华的抒情诗人之一，创作的诗歌节奏明快，洋溢着积极的乐观主义精神，表达了对美好生活的向往和追求。他的诗歌意境优美，激情洋溢，描写精微，而且充满了音乐感。本书收录了雪莱最杰出和最具代表性的诗歌作品，包括《颂歌》《西风颂》《致云雀》《爱的哲学》等。《雪莱诗选》也是著名翻译家江枫的代表译作，首版在1980年出版之初，就在广大诗歌读者中引发热烈反响，受到艾青、臧克家、卞之琳等著名诗人的喜爱。江枫译《雪莱诗选》是目前收录最全面、内容最丰富的雪莱诗歌选集，本书是人民文学出版社独家译本。",
 			"publisher": "人民文学出版社",
 			"translator": "江枫",
-			"publicRating": 8.3,
+			"publicRating": 8.1,
 			"ratingCount": 33,
 			"publishTime": "2026-01-21 00:00:00",
 			"isbn": "9787020197668",
@@ -2966,15 +2982,7 @@
 			"reviewCount": 0,
 			"bookmarkCount": 1,
 			"readTime": 0,
-			"tags": [],
-			"intro": "★文化人类学典范之作，了解日本民族文化不可错过的经典读物； ★基于英文原版的全新译本。  【作者简介】鲁思·本尼迪克特（ Ruth Benedict ，1887-1948），美国文化人类学先驱。1919年进入哥伦比亚大学研究人类学，师从有“美国人类学之父”之称的弗朗兹·博厄斯，1923年获博士学位，1934年出版开拓性的专著《文化模式》。1944年，她受美国中央情报局委托，撰写了一份日本研究报告，该报告直接影响了美国的战后对日政策。基于此份报告，她于1946年出版《菊与刀：日本文化诸模式》，影响广泛，有学者称之为“现代日本学的鼻祖”。\n 【内容简介】《菊与刀》的前身是一份战时的日本研究报告。1944年，德日败局已定，鲁斯·本尼迪克特受美国政府委托研究对日政策。她根据文化模式理论、运用文化人类学的方法，用“菊”与“刀”来揭示日本人的矛盾性格，即日本文化的双重性，如爱美而黩武，尚礼而好斗，喜新而又顽固，服从而又不驯等，从而进一步分析日本社会的等级制及有关习俗，并得出以下结论：日本政府会投降；美国不能直接统治日本；要保有并利用日本的缘由行政机构——战后美国的决策与作者的结论一致。1946年，作者将此报告整理出版，反响巨大，亦成为日本最畅销的图书之一，因其学术价值和借鉴意义，七十多年后依然长销不衰，成为文化人类学的典范之作、了解日本民族的绕不过的经典读本，被称为现代日本学的鼻祖。本书为日本问题专家、复旦大学历史学系教授冯玮全新译本，按照英文原版翻译并加有帮助理解日本习俗文化的译注，从而保证了准确性与可读性。",
-			"publisher": "上海译文出版社",
-			"translator": "冯玮",
-			"publicRating": 0,
-			"ratingCount": 18,
-			"publishTime": "2025-01-01 00:00:00",
-			"isbn": "9787532791057",
-			"deepLink": "https://weread.qq.com/book-detail?type=1&v=14e32f80813aba140g0178ec"
+			"tags": []
 		},
 		{
 			"bookId": "40055543",
@@ -3063,14 +3071,22 @@
 			"cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
 			"category": "经济理财-管理",
 			"finishReading": 0,
-			"readUpdateTime": 1795144587,
+			"readUpdateTime": 1798039957,
 			"updateTime": 1708525941,
-			"progress": 0,
-			"noteCount": 0,
-			"reviewCount": 0,
-			"bookmarkCount": 0,
+			"progress": 27,
+			"noteCount": 54,
+			"reviewCount": 2,
+			"bookmarkCount": 25,
 			"readTime": 0,
-			"tags": []
+			"tags": [],
+			"intro": "硅谷创投教父、PayPal创始人作品，斯坦福大学改变未来的一堂课，为世界创造价值的商业哲学在科技剧烈改变世界的今天，想要成功，你必须在一切发生之前研究结局。你必须找到创新的独特方式，让未来不仅仅与众不同，而且更加美好。从0到1，为自己创造无限的机会与价值！《从0到1》为你开启创新的秘密。PayPal公司创始人、Facebook第一位外部投资者彼得·蒂尔在本书中详细阐述了自己的创业历程与心得，包括如何避免竞争、如何进行垄断、如何发现新的市场。",
+			"publisher": "中信出版集团",
+			"translator": "高玉芳",
+			"publicRating": 7.3,
+			"ratingCount": 17061,
+			"publishTime": "2015-01-20 00:00:00",
+			"isbn": "9787508649719",
+			"deepLink": "https://weread.qq.com/book-detail?type=1&v=3973284058a49f39706f0c0"
 		},
 		{
 			"bookId": "23796488",
@@ -3666,8 +3682,8 @@
 			"intro": "《政府论》，洛克政治哲学代表作。上篇集中驳斥君权神授说和王位世袭论，实质上是驳斥专制独裁说和权力世袭论。下篇以社会契约为支点，阐述天赋人权和民赋公权学说，得出结论：人民享有主权，可以采取一切手段，推翻无法保障国民生命、自由、安全和财产的政府。它出色完成了为英国“光荣革命”提供思想武器和进行辩护的任务，对伏尔泰、孟德斯鸠和卢梭等欧洲启蒙思想家以及汉密尔顿、麦迪逊和杰斐逊等“美国之父”具有重要影响，对美国独立战争和法国大革命具有推动作用。马克思、恩格斯的著作，汲取了其合理内容。我国人民当家作主的思想、理论和实践，体现了其精神。",
 			"publisher": "",
 			"translator": "钟书峰",
-			"publicRating": 9.3,
-			"ratingCount": 659,
+			"publicRating": 9.4,
+			"ratingCount": 660,
 			"publishTime": "2024-04-01 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=5c832060813ab8c2dg018e58"
@@ -3859,7 +3875,7 @@
 			"publisher": "人民文学出版社",
 			"translator": "",
 			"publicRating": 9.2,
-			"ratingCount": 82780,
+			"ratingCount": 82795,
 			"publishTime": "2011-04-01 00:00:00",
 			"isbn": "9787020083442",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=43f327705a48fc43feb9160"
@@ -3931,7 +3947,7 @@
 			"publisher": "人民文学出版社",
 			"translator": "刘林海",
 			"publicRating": 8.9,
-			"ratingCount": 2988,
+			"ratingCount": 2989,
 			"publishTime": "2018-11-01 00:00:00",
 			"isbn": "9787020145072",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=679328a0813ab8004g01640f"
@@ -3987,7 +4003,7 @@
 			"publisher": "上海社会科学院出版社有限公司",
 			"translator": "郭楠",
 			"publicRating": 7.8,
-			"ratingCount": 9905,
+			"ratingCount": 9917,
 			"publishTime": "2021-09-10 00:00:00",
 			"isbn": "9787552036107",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=c9d327e0727abffcc9d74ab"
@@ -4091,7 +4107,7 @@
 			"publisher": "中信出版集团",
 			"translator": "宋娀",
 			"publicRating": 7,
-			"ratingCount": 4281,
+			"ratingCount": 4282,
 			"publishTime": "2019-03-01 00:00:00",
 			"isbn": "9787508697086",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=bd532c60717d45cbbd5f214"
@@ -4658,7 +4674,7 @@
 			"intro": "一句“过去那么穷都能养几个”，掩盖了多少被忽略的童年和女性牺牲？本书从人口焦虑出发，直面代际观念的碰撞：长辈记得的是热闹大家庭，年轻人看到的是房贷、失业风险、教育竞争、养老压力和不平等的育儿分工。它拆解高生育年代的运行逻辑，也解释今天的年轻人为何对生育如此谨慎。我们将重新思考：一个孩子，究竟应该在怎样的条件下被迎接。",
 			"publisher": "",
 			"translator": "",
-			"publicRating": 8.1,
+			"publicRating": 8,
 			"ratingCount": 356,
 			"publishTime": "2026-05-18 00:00:00",
 			"isbn": "",
@@ -5067,7 +5083,7 @@
 			"publisher": "北京出版集团北京十月文艺出版社",
 			"translator": "",
 			"publicRating": 7.8,
-			"ratingCount": 15629,
+			"ratingCount": 15632,
 			"publishTime": "2017-04-01 00:00:00",
 			"isbn": "9787530220368",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=7ec327605dedb97ec29ed8f"
@@ -5267,7 +5283,7 @@
 			"publisher": "天津人民出版社",
 			"translator": "黄可以",
 			"publicRating": 8.1,
-			"ratingCount": 3565,
+			"ratingCount": 3567,
 			"publishTime": "2025-07-01 00:00:00",
 			"isbn": "9787201213095",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=160321a0813aba1dfg0109cf"
@@ -5515,7 +5531,7 @@
 			"publisher": "上海译文出版社",
 			"translator": "周煦良;汤永宽",
 			"publicRating": 7.4,
-			"ratingCount": 2751,
+			"ratingCount": 2753,
 			"publishTime": "2012-06-01 00:00:00",
 			"isbn": "9787532758012",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=e7432500716b1b16e74bad2"
@@ -5579,7 +5595,7 @@
 			"publisher": "上海文化出版社",
 			"translator": "钱春绮",
 			"publicRating": 8.8,
-			"ratingCount": 3434,
+			"ratingCount": 3433,
 			"publishTime": "2020-01-01 00:00:00",
 			"isbn": "9787553518329",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d5632b5071a6840bd56401b"
@@ -5763,7 +5779,7 @@
 			"publisher": "天津人民出版社",
 			"translator": "姜乙",
 			"publicRating": 9,
-			"ratingCount": 80017,
+			"ratingCount": 80041,
 			"publishTime": "2017-01-01 00:00:00",
 			"isbn": "9787201112695",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=3a832f705d0d1f3a8ec72ff"
@@ -5947,7 +5963,7 @@
 			"publisher": "",
 			"translator": "马晓娜",
 			"publicRating": 7.5,
-			"ratingCount": 1607,
+			"ratingCount": 1608,
 			"publishTime": "2025-01-09 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=be932230813ab9941g010d2f"
@@ -6091,7 +6107,7 @@
 			"publisher": "上海译文出版社",
 			"translator": "柳鸣九",
 			"publicRating": 8.8,
-			"ratingCount": 33241,
+			"ratingCount": 33258,
 			"publishTime": "2013-08-01 00:00:00",
 			"isbn": "9787532761760",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=7bd329e05debc57bdc79852"
@@ -6379,7 +6395,7 @@
 			"publisher": "上海译文出版社",
 			"translator": "王永年",
 			"publicRating": 8.1,
-			"ratingCount": 6588,
+			"ratingCount": 6593,
 			"publishTime": "2015-06-01 00:00:00",
 			"isbn": "9787532762897",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=c3b32c805e41e6c3b9eb04f"
@@ -6403,7 +6419,7 @@
 			"publisher": "湖南人民出版社",
 			"translator": "袁筱一",
 			"publicRating": 8.3,
-			"ratingCount": 3567,
+			"ratingCount": 3568,
 			"publishTime": "2021-02-01 00:00:00",
 			"isbn": "9787556125913",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=c51324f0722dd399c51f4c8"
@@ -6587,7 +6603,7 @@
 			"publisher": "长江出版社",
 			"translator": "",
 			"publicRating": 7.8,
-			"ratingCount": 1565,
+			"ratingCount": 1566,
 			"publishTime": "2014-04-01 00:00:00",
 			"isbn": "9787549225422",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=f2532a305e3deef25dae350"
@@ -6611,7 +6627,7 @@
 			"publisher": "人民邮电出版社",
 			"translator": "傅小兰 等",
 			"publicRating": 9,
-			"ratingCount": 2080,
+			"ratingCount": 2081,
 			"publishTime": "2022-08-01 00:00:00",
 			"isbn": "9787115581495",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=631324c0813ab735bg01382c"
@@ -6715,7 +6731,7 @@
 			"publisher": "中信出版集团",
 			"translator": "章艳",
 			"publicRating": 7.7,
-			"ratingCount": 23543,
+			"ratingCount": 23544,
 			"publishTime": "2015-05-01 00:00:00",
 			"isbn": "9787508648286",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=aef326f05d0f19aef085d2b"
@@ -6899,7 +6915,7 @@
 			"publisher": "人民邮电出版社",
 			"translator": "",
 			"publicRating": 9.1,
-			"ratingCount": 4421,
+			"ratingCount": 4420,
 			"publishTime": "2021-06-01 00:00:00",
 			"isbn": "9787115564481",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=3d4322207265c45f3d40a55"
@@ -7037,8 +7053,8 @@
 			"intro": "在这个AI颠覆认知、信息爆炸冲击理性的时代，我们比任何时候都更需要回答：当“确定性”成为稀缺品，如何在混沌中锚定方向？如何用理性思维突破认知局限，做出理性的决策？英国物理学会会士、南方科技大学教授马兆远，以“科学+哲学”的跨界视野，交出了一份破局之作。他不仅是25岁获牛津物理学博士、30岁领军中国空间站冷原子实验的知名科学家，更因“一座难求”的逻辑课被学生称为“宝藏教授”——其MBA精品课“马导的逻辑课”，用鲜活案例拆解抽象思维，早已成为职场人、创业者的“思维健身房”。\n本书以“如何用理性应对不确定性”为核心，贯穿古希腊哲学到量子力学的前沿探索，打破学科壁垒：从亚里士多德逻辑的诞生到哥德尔不完备定理对“完美真理”的终结，从量子力学颠覆“确定因果”到混沌理论揭示“预测极限”，从贝叶斯统计改写“认知逻辑”到熵增定律破解“躺平陷阱”——马兆远用“科学史+思维进化”的双重视角，还原理性与科学的本质：它们不是“终极答案”，而是人类应对未知的“思维工具”。",
 			"publisher": "浙江科学技术出版社",
 			"translator": "",
-			"publicRating": 7.5,
-			"ratingCount": 506,
+			"publicRating": 7.6,
+			"ratingCount": 508,
 			"publishTime": "2025-09-11 00:00:00",
 			"isbn": "9787573918949",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=ef832f90813aba7f9g010253"
@@ -7174,7 +7190,7 @@
 			"publisher": "",
 			"translator": "张贝",
 			"publicRating": 7.6,
-			"ratingCount": 2339,
+			"ratingCount": 2343,
 			"publishTime": "2024-12-26 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d1732010813ab983cg012120"
@@ -7406,7 +7422,7 @@
 			"publisher": "",
 			"translator": "钟书峰",
 			"publicRating": 9.1,
-			"ratingCount": 4899,
+			"ratingCount": 4901,
 			"publishTime": "2024-04-01 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d8832880813ab8b0eg012786"
@@ -7430,7 +7446,7 @@
 			"publisher": "译林出版社",
 			"translator": "孙仲旭",
 			"publicRating": 9,
-			"ratingCount": 17206,
+			"ratingCount": 17208,
 			"publishTime": "2013-10-01 00:00:00",
 			"isbn": "9787544741835",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=4be320905b94534becfd24b"
@@ -7486,7 +7502,7 @@
 			"publisher": "译林出版社",
 			"translator": "李贻琼",
 			"publicRating": 8.9,
-			"ratingCount": 6349,
+			"ratingCount": 6350,
 			"publishTime": "2022-08-01 00:00:00",
 			"isbn": "9787544791083",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=fde32160813ab70e3g011eee"
@@ -28172,6 +28188,438 @@
 			"chapter": "第二章 战争中的日本人",
 			"text": "在日军偷袭珍珠港以前，“精神终将战胜物质”这一信条就已深入人心。",
 			"createTime": "2026-04-14T06:38:40"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "战争与和平",
+			"text": "竞争使人出现幻觉，徒劳去抓一些并不存在的“机会”。",
+			"createTime": "2026-12-23T15:30:14"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "战争与和平",
+			"text": "模仿性竞争的危害也许能解释为什么患有像阿斯伯格综合征（患者有社交障碍）这种病的人目前在硅谷更占优势。这些人对社会动态没那么敏感，因此不会盲从跟风",
+			"createTime": "2026-12-23T15:30:04"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "战争与和平",
+			"text": "按照马克思所说，人们因为差异才会斗争。无产阶级和资产阶级因为观点与目标截然不同（来自于不同的物质环境）而斗争。差异越大，冲突就越大。对莎士比亚来说则恰恰相反，所有的斗争者都或多或少有些相似。由于没有什么好争的，所以他们为什么而争斗不得而知。",
+			"createTime": "2026-12-23T15:28:44"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第4章 竞争意识",
+			"text": "高等教育是一场困局，在高中时对未来有宏伟规划的学生，最后却陷入了与智力程度不相上下的同侪在传统职场上的竞争，如企业管理咨询和投资银行业务。为了获得把自己转变成一个墨守成规之人的特权",
+			"createTime": "2026-12-23T15:27:15"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第4章 竞争意识",
+			"text": "我们的教育体系既促使我们去竞争，也反映了我们对竞争的痴迷。成绩本身就是对每个学生竞争力的精准测度，分数最高的学生既得到地位又得到证书。我们用同样的方法教授年轻人同样的内容，而不顾个人的天赋和爱好。无法安静地一直坐在书桌前学习的学生，在环境的影响下感觉自己好像低人一等；而在考试和作业上出类拔萃的孩子最终都是在这个怪异的、与现实世界没有交集的学术界里找到个人定位。",
+			"createTime": "2026-12-23T15:26:54"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第4章 竞争意识",
+			"text": "竞争是一种观念——这种观念在整个社会中蔓延，扭曲了我们的思想。我们宣扬竞争，内化竞争的必要性，颁布竞争的条律；结果就是，尽管竞争越来越激烈，我们实际获得的却越来越少，我们把自己困在了竞争中。",
+			"createTime": "2026-12-23T15:26:11"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断资本主义",
+			"text": "每个垄断企业都是靠解决一个独一无二的问题获得垄断地位；而企业失败的原因却相同：它们都无法逃脱竞争。",
+			"createTime": "2026-12-23T15:25:30"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断资本主义",
+			"text": "如果垄断企业的趋势是阻碍进步，那我们应该抵制这种危险企业。但是进步的历史事实上是垄断企业不断更新换代的过程。",
+			"createTime": "2026-12-23T15:23:11"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断资本主义",
+			"text": "但世界是动态的，我们可以创造更好的新事物。富有创意的垄断者创造出崭新的事物，给消费者更多的选择。有创意的垄断企业不仅对外界社会没有坏影响，相反，它们是使社会更美好的推动力。",
+			"createTime": "2026-12-23T15:22:27"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "冷酷无情的市场",
+			"text": "谷歌那样的垄断企业则与众不同。因为不用担心和别的企业竞争，它有更大的自主权去关心自己的员工、产品和在更广阔世界里的影响力。",
+			"createTime": "2026-12-23T15:20:32"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "冷酷无情的市场",
+			"text": "（法国大厨贝尔纳·卢瓦索是米其林三星得主，他曾这样说：“如果失掉一颗星，我就会去自杀。”卢瓦索保持着他的等级，但是2003年他还是自杀了，因为一家法国餐饮指南调低了其餐厅等级。）竞争生态系统把人变得冷酷无情，甚至剥夺了人的生命。",
+			"createTime": "2026-12-23T15:20:20"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "企业的谎言",
+			"text": "相反，垄断者通过把他们的市场描述成若干大市场的并集来伪装他们的垄断性：",
+			"createTime": "2026-12-23T15:19:41"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "企业的谎言",
+			"text": "非垄断者通过把他们的市场定义成各种更小市场的交集来夸大自己的独特性：",
+			"createTime": "2026-12-23T15:19:32"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "企业的谎言",
+			"text": "“谷歌”已经作为一个动词被编入《牛津英语大词典》。而这是必应（微软推出的一款搜索引擎）做不到的。",
+			"createTime": "2026-12-23T15:18:16"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "企业的谎言",
+			"text": "垄断者为了自我保护而撒谎。他们知道炫耀垄断会招致检查、审核，甚至遭受打击，所以为了继续不受干扰地获得垄断利润，他们会想方设法来隐瞒垄断这个事实，通常的方法是夸大（并不存在的）竞争。",
+			"createTime": "2026-12-23T15:18:04"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第3章 所有成功的企业都是不同的",
+			"text": "美国人神话了竞争，赞颂竞争使他们免于排队领面包的窘境。事实上，资本主义和竞争的概念恰恰相反。资本主义基于资本的累积，而如果处于完全竞争之下，利润就会消失。企业家们从中获得的教训很清楚：如果你想创造并获得持久的价值，不要只是跟风建立一个没有特色的企业。",
+			"createTime": "2026-12-23T15:17:42"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第3章 所有成功的企业都是不同的",
+			"text": "经济学家用两个简单模型解释了这两种现象：一是完全竞争，二是垄断。在经济学入门的第一课中，“完全竞争”是一种理想的、默认的状态。所谓的完全竞争市场在供求相当时达到平衡。处于竞争市场中的每个公司之间没有差别，卖的都是同质产品。",
+			"createTime": "2026-12-23T15:17:13"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "获得的经验教训",
+			"text": "1.大胆尝试胜过平庸保守。2.坏计划也好过没有计划。3.竞争性市场很难赚钱。4.营销和产品同样重要。",
+			"createTime": "2026-12-23T15:15:54"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "获得的经验教训",
+			"text": "④专注于产品，而非营销。如果你的产品需要广告或营销人员去推销，就说明你的产品还不够好：科技应用于商业应该主打产品开发，而不是分销。在泡沫年代打广告显然都是浪费，唯一持久的成长是爆发式成长。",
+			"createTime": "2026-12-23T15:15:33"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "获得的经验教训",
+			"text": "所有的公司都必须留出一定空间，不要事事都严格计划。你不知道你的事业会变成什么样，事先规划通常既死板又不现实。相反，你应该做些尝试，反复实践，把创业当成未知的实验。",
+			"createTime": "2026-12-23T15:15:24"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "获得的经验教训",
+			"text": "不能沉溺在宏大的愿景中，否则会使泡沫膨胀。自称可以成大事的人都不可信，因为心存改变世界之雄心的人通常要更加谦逊。小幅地循序渐进地成长是安全前进的唯一道路。",
+			"createTime": "2026-12-23T15:15:02"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "获得的经验教训",
+			"text": "90年代从“砖块到网络”的转变没有取得预期的成果，投资者又重新把目光放到了砖块（房地产）和金砖国家（全球化）上，结果造成了另一场泡沫——这次发生在房地产市场。",
+			"createTime": "2026-12-23T15:14:46"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "获得的经验教训",
+			"text": "纳斯达克指数在2000年3月中旬达到了峰值5048点，然后在4月中旬跌至3321点。在2002年10月降到1114点触底反弹之前，市场崩溃一直被解读为对90年代科技乐观主义的审判。而这之后，曾经充满希望的90年代又重新被定义成疯狂贪婪的时代。纳斯达克的崩溃宣告了这个时代的终结。",
+			"createTime": "2026-12-23T15:14:25"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "获得的经验教训",
+			"text": "“他们说派对在2000年午夜12点结束，哎呀！没时间了！所以，今晚我就要办一个派对，像1999年那样狂欢！”——王子(Prince)",
+			"createTime": "2026-12-23T15:14:03"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "PayPal狂热",
+			"text": "考虑到巨大的用户基数及我们从顾客的交易中收取的小额手续费，我们肯定会获利。",
+			"createTime": "2026-12-23T15:13:40"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "PayPal狂热",
+			"text": "每位新用户一注册即可得到10美元，每推荐一个朋友来注册就能再得10美元。这个方法帮我们招来数十万新用户，呈指数级增长。",
+			"createTime": "2026-12-23T15:13:01"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "PayPal狂热",
+			"text": "掌上电脑当时还是稀罕物，但是电子邮件已经普及，所以我们决定另辟蹊径——开发一个电子邮件支付系统。",
+			"createTime": "2026-12-23T15:10:42"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "PayPal狂热",
+			"text": "1999年末，我经营起了PayPal公司，当时真是又惊又怕——并非因为我不相信我的公司，而是因为好像硅谷里的每个人都时刻准备着相信任何事。我目光所及的每个地方，人们随心所欲开创公司、改革公司",
+			"createTime": "2026-12-23T15:10:17"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "硅谷淘金热：1998年9月～2000年3月",
+			"text": "这些纸上百万富翁为上千美元的宴会埋单，并企图用初创公司的股票来支付（有时甚至成功了）。大批的人放弃了收入不菲的工作，去开办公司，或进入初创公司上班。我认识一个40多岁的研究生，他在1999年开了6家不同的公司。（通常，40岁的研究生就很让人感觉奇怪，一次开6家公司更是疯狂，但是在90年代末，人们却认为这些特质是成功的组合。）",
+			"createTime": "2026-12-23T15:09:50"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "20世纪90年代的互联网热潮",
+			"text": "1997年7月东亚金融危机爆发。裙带资本主义和巨额外债使泰国、印尼、韩国的经济一落千丈。卢布危机在1998年8月接踵而来，俄罗斯那时已长期陷入财",
+			"createTime": "2026-12-23T15:07:37"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "20世纪90年代的互联网热潮",
+			"text": "美联储主席艾伦·格林斯潘曾警告说“非理性繁荣”可能会导致“资产价格虚增”。科技投资者摩拳擦掌，但并未表现出明显的不理性。这确实太容易让人们忽视世界其他地方发展的不顺。",
+			"createTime": "2026-12-23T15:07:27"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "20世纪90年代的互联网热潮",
+			"text": "在1997年5月以4.38亿美元的估值上市。到1998年春天，每家公司的股价都翻了两番。这些公司的收益是非网络公司收益的数倍之高，怀疑论者对此提出了质疑。显而易见，市场已经陷入疯狂。",
+			"createTime": "2026-12-23T15:07:14"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "20世纪90年代的互联网热潮",
+			"text": "本眼看就要赢得半导体之战。互联网尚未起飞，一方面因为它的商业用途受到限制（直到1992年末），另一方面是缺少好用的浏览器。",
+			"createTime": "2026-12-23T15:06:48"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "20世纪90年代的互联网热潮",
+			"text": "不管是涅槃乐队的垃圾摇滚狂潮，还是人们对海洛因的痴迷，所反映的都不是希望和信心。",
+			"createTime": "2026-12-23T15:05:16"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "20世纪90年代的互联网热潮",
+			"text": "1992～1994年底的美国，弥漫着令人抑郁的氛围。美国士兵死在索马里摩加迪沙的画面在电视新闻中循环播放。工作机会流向墨西哥，加深了美国社会对全球化和美国竞争力的忧虑。",
+			"createTime": "2026-12-23T15:05:05"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "20世纪90年代的互联网热潮",
+			"text": "在90年代末那18个月（1998年9月～2000年3月）里，我们完全沉浸在网络的世界里，将全球化发展抛到了九霄云外。",
+			"createTime": "2026-12-23T15:04:50"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第2章 像1999年那样狂欢",
+			"text": "传统的“新经济”观念将网站页面浏览量视为比利润更权威、更着眼未来的财务衡量标准。",
+			"createTime": "2026-12-23T15:04:05"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第2章 像1999年那样狂欢",
+			"text": "尼采曾在精神错乱前写道：“个人发生精神错乱很少见，但对群体、政党、国家、时代而言，精神错乱却很普遍。”如果你能识别出那些不切实际的大众观点，你就能看到隐藏在这些观点背后的反主流事实。",
+			"createTime": "2026-12-23T15:03:49"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "创业思维",
+			"text": "它并不是一本指南，也不是单纯提供知识，而是一场思维运动。而恰恰每个初创公司都不得不做这场思维运动：质疑现有观念，从零开始重新审视自己所从事的业务。",
+			"createTime": "2026-12-23T15:03:30"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "创业思维",
+			"text": "从另一个极端说，如果舍弃团体，一个孤独的天才可能会创造出经典的文学艺术作品，却不能创造出整个产业。初创公司遵守这样一个原则，你需要和其他人合作来完成工作，但也需要控制规模，使组织有效运转。",
+			"createTime": "2026-12-23T15:03:19"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "创业思维",
+			"text": "因为在大组织中发展新事物很难，而单打独斗更是难上加难。官僚阶层行动迟缓，效率低下，既得利益者不愿意冒险。在功能极端失调的组织中，要想获得晋升机会，告诉别人你在工作比挽起袖子做事更重要。",
+			"createTime": "2026-12-23T15:03:07"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "从0到1：进步的未来",
+			"text": "智能手机使我们忽略了周围，也使我们忽视了周围的事物有多陈旧：只有电脑和通信自20世纪中叶取得了巨大发展。",
+			"createTime": "2026-12-23T15:02:41"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "从0到1：进步的未来",
+			"text": "在资源稀缺的今天，丢掉科技创新的全球化不会长久。",
+			"createTime": "2026-12-23T14:49:15"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "从0到1：进步的未来",
+			"text": "任何新方法，任何可以使事情更易完成的方法都是科技，这才是对科技的正确理解。",
+			"createTime": "2026-12-23T14:48:31"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "从0到1：进步的未来",
+			"text": "中国是全球化的范例，它的20年计划就是成为今天的美国。中国已经直接复制了发达国家的有用之物：19世纪的铁路、20世纪的空调，甚至整个城市。也许这种复制可以使中国在建设道路上少走几步——比如，不用安装陆上线路，直接实现无线通信，但是，这依然是在复制。",
+			"createTime": "2026-12-23T14:48:18"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第1章 未来的挑战",
+			"text": "从小处看，未来只是还没有到来的时刻的集合。但是真正使未来如此独特和重要的并非因为未来没有发生，而是未来的世界会与此刻不同。",
+			"createTime": "2026-12-23T14:47:54"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第1章 未来的挑战",
+			"text": "。出彩的回答很少，相对于智慧，这些想法缺少的更是勇气。",
+			"createTime": "2026-12-23T14:47:40"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "前言",
+			"text": "人类之所以有别于其他物种，是因为人类有创造奇迹的能力。我们称这些奇迹为科技。",
+			"createTime": "2026-12-23T14:32:31"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "前言",
+			"text": "商业世界的每一刻都不会重演。下一个比尔·盖茨不会再开发操作系统，下一个拉里·佩奇或是谢尔盖·布林不会再研发搜索引擎，下一个马克·扎克伯格也不会去创建社交网络。如果你照搬这些人的做法，你就不是在向他们学习。",
+			"createTime": "2026-12-23T14:31:33"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "序1 改变世界的逆行者",
+			"text": "彼得·蒂尔奉献给世界的，将不仅是一批伟大的公司和科技，还包括他这种站在人类发展高度来考虑问题的思想。",
+			"createTime": "2026-12-23T14:30:50"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "序1 改变世界的逆行者",
+			"text": "彼得·蒂尔要证明的是：人们除了高等教育之外，还有其他的成功路径。",
+			"createTime": "2026-12-23T14:30:40"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "序1 改变世界的逆行者",
+			"text": "假如比尔·盖茨或马克·扎克伯格等到从哈佛毕业再创业的话，人类就不会有微软和Facebook，或微软和Facebook就不是比尔和马克的了！",
+			"createTime": "2026-12-23T14:29:05"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "序1 改变世界的逆行者",
+			"text": "包括埃隆·马斯克在内的人称“PayPal黑帮”的一群哥们儿，重新出发，做特斯拉的做特斯拉，办领英(LinkedIn)的办领英，而彼得·蒂尔选择做投资，创办了Founders Fund（创始人基金），开启了硅谷投资界的新格局。",
+			"createTime": "2026-12-23T14:27:56"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "序1 改变世界的逆行者",
+			"text": "彼得·蒂尔在我眼中已经超越了一个具体的人，而是一种精神和象征。他象征着美国异想天开、特立独行但又脚踏实地、从无到有的创新精神。这种人，如同乔布斯，死了依然活着，活着又何必着急见面？",
+			"createTime": "2026-12-23T14:27:46"
 		},
 		{
 			"bookId": "3300075248",
@@ -57903,11 +58351,11 @@
 		}
 	],
 	"stats": {
-		"totalReadTime": 856161,
-		"readDays": 382,
-		"readBooks": 177,
+		"totalReadTime": 857871,
+		"readDays": 383,
+		"readBooks": 178,
 		"finishedBooks": 29,
-		"noteCount": 9506,
+		"noteCount": 9587,
 		"preferTimeWord": "偏好白天阅读",
 		"preferCategoryWord": "偏好阅读文学",
 		"preferCategory": [
@@ -59205,18 +59653,6 @@
 				"seconds": 1798
 			},
 			{
-				"date": "2026-12-13",
-				"seconds": 0
-			},
-			{
-				"date": "2026-12-14",
-				"seconds": 0
-			},
-			{
-				"date": "2026-12-15",
-				"seconds": 0
-			},
-			{
 				"date": "2026-12-16",
 				"seconds": 5
 			},
@@ -59231,11 +59667,23 @@
 			{
 				"date": "2026-12-19",
 				"seconds": 62
+			},
+			{
+				"date": "2026-12-20",
+				"seconds": 0
+			},
+			{
+				"date": "2026-12-21",
+				"seconds": 0
+			},
+			{
+				"date": "2026-12-22",
+				"seconds": 1710
 			}
 		]
 	},
 	"profile": {
-		"totalBooks": 472,
+		"totalBooks": 473,
 		"secretCount": 32,
 		"favBook": {
 			"title": "西西弗神话",
@@ -59243,6 +59691,6 @@
 			"cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/721/36557721/s_36557721.jpg"
 		}
 	},
-	"generatedAt": "2026-12-22T15:59:28.296Z",
+	"generatedAt": "2026-12-23T15:53:44.713Z",
 	"isMock": false
 }
