@@ -71,14 +71,22 @@
 			"cover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
 			"category": "科学技术-工业技术",
 			"finishReading": 0,
-			"readUpdateTime": 1798037150,
+			"readUpdateTime": 1798104865,
 			"updateTime": 1789470284,
-			"progress": 0,
-			"noteCount": 0,
+			"progress": 28,
+			"noteCount": 72,
 			"reviewCount": 0,
-			"bookmarkCount": 1,
+			"bookmarkCount": 25,
 			"readTime": 0,
-			"tags": []
+			"tags": [],
+			"intro": "两位作者持续多年扎根人工智能前沿领域，这本书是他们在科学研究的过程中蹦出的意外火花。因为这一全新发现并不是直接回馈于他们本身所处的人工智能领域，而是“无心插柳”收获了对人类约定俗成的思维方式的全新颠覆。这一研究打破了人类世界延续多年、难以撼动的、依靠目标和计划成事的文化基因，真正开启了人类伟大创新的惊喜之旅。\r\n他们在学校、TED、科研论坛等场合公开演讲，让这一新思维方式影响并激励了许多人。他们自身也凭借写入本书的“寻宝者思维”“踏脚石模型”“新奇性探索”等具体思维方法，在人工智能研发领域取得了飞跃式的突破和进展，产生了一系列惠及人类的伟大创造。",
+			"publisher": "中译出版社",
+			"translator": "彭相珍",
+			"publicRating": 6.6,
+			"ratingCount": 1902,
+			"publishTime": "2023-05-01 00:00:00",
+			"isbn": "9787500173625",
+			"deepLink": "https://weread.qq.com/book-detail?type=1&v=0bf32020813ab7e6bg016510"
 		},
 		{
 			"bookId": "3300022556",
@@ -131,7 +139,7 @@
 			"publisher": "中信出版集团",
 			"translator": "赵灿",
 			"publicRating": 8.7,
-			"ratingCount": 46078,
+			"ratingCount": 46103,
 			"publishTime": "2022-05-01 00:00:00",
 			"isbn": "9787521741124",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=e1e32b00729fc94fe1e824d"
@@ -443,7 +451,7 @@
 			"publisher": "",
 			"translator": "钟书峰",
 			"publicRating": 9.4,
-			"ratingCount": 1575,
+			"ratingCount": 1576,
 			"publishTime": "2026-06-02 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=6d732670813abb509g016cff"
@@ -707,7 +715,7 @@
 			"publisher": "",
 			"translator": "程德",
 			"publicRating": 8.8,
-			"ratingCount": 689,
+			"ratingCount": 690,
 			"publishTime": "2025-09-01 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d5532920813aba58fg0163a2"
@@ -763,7 +771,7 @@
 			"publisher": "人民文学出版社",
 			"translator": "刘福堂",
 			"publicRating": 7.8,
-			"ratingCount": 10203,
+			"ratingCount": 10202,
 			"publishTime": "2018-11-01 00:00:00",
 			"isbn": "9787020145348",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d7d32d70722dd429d7d723d"
@@ -843,7 +851,7 @@
 			"publisher": "天津人民出版社",
 			"translator": "易海舟",
 			"publicRating": 7.9,
-			"ratingCount": 10144,
+			"ratingCount": 10149,
 			"publishTime": "2018-12-01 00:00:00",
 			"isbn": "9787201142708",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=a2f32870716dd8fca2f03e8"
@@ -987,7 +995,7 @@
 			"publisher": "上海三联书店",
 			"translator": "",
 			"publicRating": 8.8,
-			"ratingCount": 6870,
+			"ratingCount": 6872,
 			"publishTime": "2023-01-30 00:00:00",
 			"isbn": "9787542677815",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=f0032f50813ab7e04g012a8d"
@@ -1171,7 +1179,7 @@
 			"publisher": "机械工业出版社",
 			"translator": "渠海霞",
 			"publicRating": 8.7,
-			"ratingCount": 172686,
+			"ratingCount": 172732,
 			"publishTime": "2017-05-01 00:00:00",
 			"isbn": "9787111495482",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=8b9329607186dc198b9bdab"
@@ -1339,7 +1347,7 @@
 			"publisher": "",
 			"translator": "",
 			"publicRating": 8.9,
-			"ratingCount": 1588,
+			"ratingCount": 1591,
 			"publishTime": "2025-06-12 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=719321d0813aba066g016eeb"
@@ -1427,7 +1435,7 @@
 			"publisher": "人民邮电出版社有限公司",
 			"translator": "覃立波  冯骁骋  刘乾",
 			"publicRating": 9,
-			"ratingCount": 355,
+			"ratingCount": 354,
 			"publishTime": "2025-04-01 00:00:00",
 			"isbn": "9787115666000",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=52e320c0813ab9edeg01750f"
@@ -1587,7 +1595,7 @@
 			"publisher": "中信出版集团",
 			"translator": "王一力",
 			"publicRating": 7.5,
-			"ratingCount": 6859,
+			"ratingCount": 6862,
 			"publishTime": "2019-06-01 00:00:00",
 			"isbn": "9787521704693",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=62a32c7071889fee62ad6ac"
@@ -1678,15 +1686,7 @@
 			"reviewCount": 0,
 			"bookmarkCount": 0,
 			"readTime": 0,
-			"tags": [],
-			"intro": "《一九八四》（1949）是乔治·奥威尔的传世之作，堪称世界文坛最著名的反乌托邦、反极权的政治讽喻小说。他在小说中创造的“老大哥”、“双重思想”、“新话”等词汇都已收入权威的英语词典，甚至由他的姓衍生出“奥威尔式”（Orwellian）、“奥威尔主义”（Orwellism）这样的通用词汇，不断出现在报道国际新闻的记者笔下，足见其作品在英语国家影响之深远。“多一个人看奥威尔，就多了一份自由的保障，”有论家如是说。",
-			"publisher": "上海译文出版社",
-			"translator": "董乐山",
-			"publicRating": 9.2,
-			"ratingCount": 7643,
-			"publishTime": "2009-06-01 00:00:00",
-			"isbn": "9787532747993",
-			"deepLink": "https://weread.qq.com/book-detail?type=1&v=dde328c071860af6dde328f"
+			"tags": []
 		},
 		{
 			"bookId": "33707832",
@@ -2475,7 +2475,7 @@
 			"publisher": "",
 			"translator": "陈曌",
 			"publicRating": 7.7,
-			"ratingCount": 1633,
+			"ratingCount": 1636,
 			"publishTime": "2025-07-01 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=83b327d0813aba1a2g0147f6"
@@ -2707,7 +2707,7 @@
 			"publisher": "人民邮电出版社有限公司",
 			"translator": "王伟平",
 			"publicRating": 8.7,
-			"ratingCount": 2868,
+			"ratingCount": 2876,
 			"publishTime": "2024-01-01 00:00:00",
 			"isbn": "9787115630216",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=16832420813ab90f3g019f92"
@@ -2914,7 +2914,7 @@
 			"intro": "雪莱是英国文学史上最有才华的抒情诗人之一，创作的诗歌节奏明快，洋溢着积极的乐观主义精神，表达了对美好生活的向往和追求。他的诗歌意境优美，激情洋溢，描写精微，而且充满了音乐感。本书收录了雪莱最杰出和最具代表性的诗歌作品，包括《颂歌》《西风颂》《致云雀》《爱的哲学》等。《雪莱诗选》也是著名翻译家江枫的代表译作，首版在1980年出版之初，就在广大诗歌读者中引发热烈反响，受到艾青、臧克家、卞之琳等著名诗人的喜爱。江枫译《雪莱诗选》是目前收录最全面、内容最丰富的雪莱诗歌选集，本书是人民文学出版社独家译本。",
 			"publisher": "人民文学出版社",
 			"translator": "江枫",
-			"publicRating": 8.1,
+			"publicRating": 8,
 			"ratingCount": 33,
 			"publishTime": "2026-01-21 00:00:00",
 			"isbn": "9787020197668",
@@ -3071,19 +3071,19 @@
 			"cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
 			"category": "经济理财-管理",
 			"finishReading": 0,
-			"readUpdateTime": 1798039957,
+			"readUpdateTime": 1798061779,
 			"updateTime": 1708525941,
-			"progress": 27,
-			"noteCount": 54,
+			"progress": 45,
+			"noteCount": 112,
 			"reviewCount": 2,
-			"bookmarkCount": 25,
+			"bookmarkCount": 40,
 			"readTime": 0,
 			"tags": [],
 			"intro": "硅谷创投教父、PayPal创始人作品，斯坦福大学改变未来的一堂课，为世界创造价值的商业哲学在科技剧烈改变世界的今天，想要成功，你必须在一切发生之前研究结局。你必须找到创新的独特方式，让未来不仅仅与众不同，而且更加美好。从0到1，为自己创造无限的机会与价值！《从0到1》为你开启创新的秘密。PayPal公司创始人、Facebook第一位外部投资者彼得·蒂尔在本书中详细阐述了自己的创业历程与心得，包括如何避免竞争、如何进行垄断、如何发现新的市场。",
 			"publisher": "中信出版集团",
 			"translator": "高玉芳",
 			"publicRating": 7.3,
-			"ratingCount": 17061,
+			"ratingCount": 17062,
 			"publishTime": "2015-01-20 00:00:00",
 			"isbn": "9787508649719",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=3973284058a49f39706f0c0"
@@ -3355,12 +3355,12 @@
 		{
 			"bookId": "650985",
 			"title": "国富论",
-			"author": "亚当·斯密",
+			"author": "[英]亚当·斯密",
 			"cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/985/650985/t6_650985.jpg",
 			"category": "经济理财-财经",
 			"finishReading": 0,
 			"readUpdateTime": 1776332826,
-			"updateTime": 1782465054,
+			"updateTime": 1798101113,
 			"progress": 0,
 			"noteCount": 0,
 			"reviewCount": 0,
@@ -3595,7 +3595,7 @@
 			"publisher": "中信出版集团",
 			"translator": "[美]林杰",
 			"publicRating": 7.8,
-			"ratingCount": 559,
+			"ratingCount": 560,
 			"publishTime": "2025-04-01 00:00:00",
 			"isbn": "9787521772432",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=1c0324c0813ab9d91g010aba"
@@ -3739,7 +3739,7 @@
 			"publisher": "",
 			"translator": "张佩芬 王奕鑫",
 			"publicRating": 7.8,
-			"ratingCount": 2408,
+			"ratingCount": 2409,
 			"publishTime": "2025-06-19 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=2eb32580813aba09dg01940c"
@@ -3875,7 +3875,7 @@
 			"publisher": "人民文学出版社",
 			"translator": "",
 			"publicRating": 9.2,
-			"ratingCount": 82795,
+			"ratingCount": 82808,
 			"publishTime": "2011-04-01 00:00:00",
 			"isbn": "9787020083442",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=43f327705a48fc43feb9160"
@@ -4003,7 +4003,7 @@
 			"publisher": "上海社会科学院出版社有限公司",
 			"translator": "郭楠",
 			"publicRating": 7.8,
-			"ratingCount": 9917,
+			"ratingCount": 9935,
 			"publishTime": "2021-09-10 00:00:00",
 			"isbn": "9787552036107",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=c9d327e0727abffcc9d74ab"
@@ -4152,7 +4152,7 @@
 			"category": "科学技术-科学科普",
 			"finishReading": 0,
 			"readUpdateTime": 1785528105,
-			"updateTime": 1780894542,
+			"updateTime": 1798098650,
 			"progress": 0,
 			"noteCount": 0,
 			"reviewCount": 0,
@@ -4267,7 +4267,7 @@
 			"publisher": "上海辞书出版社",
 			"translator": "",
 			"publicRating": 9.2,
-			"ratingCount": 238,
+			"ratingCount": 237,
 			"publishTime": "2012-05-01 00:00:00",
 			"isbn": "9787532633500",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=c7b325a071d512a7c7bf71d"
@@ -4674,8 +4674,8 @@
 			"intro": "一句“过去那么穷都能养几个”，掩盖了多少被忽略的童年和女性牺牲？本书从人口焦虑出发，直面代际观念的碰撞：长辈记得的是热闹大家庭，年轻人看到的是房贷、失业风险、教育竞争、养老压力和不平等的育儿分工。它拆解高生育年代的运行逻辑，也解释今天的年轻人为何对生育如此谨慎。我们将重新思考：一个孩子，究竟应该在怎样的条件下被迎接。",
 			"publisher": "",
 			"translator": "",
-			"publicRating": 8,
-			"ratingCount": 356,
+			"publicRating": 8.1,
+			"ratingCount": 357,
 			"publishTime": "2026-05-18 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=1ec323c0813abb8cfg010e30"
@@ -5083,7 +5083,7 @@
 			"publisher": "北京出版集团北京十月文艺出版社",
 			"translator": "",
 			"publicRating": 7.8,
-			"ratingCount": 15632,
+			"ratingCount": 15634,
 			"publishTime": "2017-04-01 00:00:00",
 			"isbn": "9787530220368",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=7ec327605dedb97ec29ed8f"
@@ -5283,7 +5283,7 @@
 			"publisher": "天津人民出版社",
 			"translator": "黄可以",
 			"publicRating": 8.1,
-			"ratingCount": 3567,
+			"ratingCount": 3572,
 			"publishTime": "2025-07-01 00:00:00",
 			"isbn": "9787201213095",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=160321a0813aba1dfg0109cf"
@@ -5531,7 +5531,7 @@
 			"publisher": "上海译文出版社",
 			"translator": "周煦良;汤永宽",
 			"publicRating": 7.4,
-			"ratingCount": 2753,
+			"ratingCount": 2755,
 			"publishTime": "2012-06-01 00:00:00",
 			"isbn": "9787532758012",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=e7432500716b1b16e74bad2"
@@ -5555,7 +5555,7 @@
 			"publisher": "机械工业出版社",
 			"translator": "孙天",
 			"publicRating": 8.6,
-			"ratingCount": 1110,
+			"ratingCount": 1111,
 			"publishTime": "2020-07-01 00:00:00",
 			"isbn": "9787111659099",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=61f322a071fac4b261f20c8"
@@ -5595,7 +5595,7 @@
 			"publisher": "上海文化出版社",
 			"translator": "钱春绮",
 			"publicRating": 8.8,
-			"ratingCount": 3433,
+			"ratingCount": 3434,
 			"publishTime": "2020-01-01 00:00:00",
 			"isbn": "9787553518329",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d5632b5071a6840bd56401b"
@@ -5779,7 +5779,7 @@
 			"publisher": "天津人民出版社",
 			"translator": "姜乙",
 			"publicRating": 9,
-			"ratingCount": 80041,
+			"ratingCount": 80064,
 			"publishTime": "2017-01-01 00:00:00",
 			"isbn": "9787201112695",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=3a832f705d0d1f3a8ec72ff"
@@ -5963,7 +5963,7 @@
 			"publisher": "",
 			"translator": "马晓娜",
 			"publicRating": 7.5,
-			"ratingCount": 1608,
+			"ratingCount": 1609,
 			"publishTime": "2025-01-09 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=be932230813ab9941g010d2f"
@@ -6003,7 +6003,7 @@
 			"publisher": "人民邮电出版社有限公司",
 			"translator": "林颖  盛文哲  韦炜",
 			"publicRating": 9,
-			"ratingCount": 775,
+			"ratingCount": 776,
 			"publishTime": "2025-05-01 00:00:00",
 			"isbn": "9787115657510",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=37632940813abb45bg011fbe"
@@ -6107,7 +6107,7 @@
 			"publisher": "上海译文出版社",
 			"translator": "柳鸣九",
 			"publicRating": 8.8,
-			"ratingCount": 33258,
+			"ratingCount": 33280,
 			"publishTime": "2013-08-01 00:00:00",
 			"isbn": "9787532761760",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=7bd329e05debc57bdc79852"
@@ -6395,7 +6395,7 @@
 			"publisher": "上海译文出版社",
 			"translator": "王永年",
 			"publicRating": 8.1,
-			"ratingCount": 6593,
+			"ratingCount": 6594,
 			"publishTime": "2015-06-01 00:00:00",
 			"isbn": "9787532762897",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=c3b32c805e41e6c3b9eb04f"
@@ -6419,7 +6419,7 @@
 			"publisher": "湖南人民出版社",
 			"translator": "袁筱一",
 			"publicRating": 8.3,
-			"ratingCount": 3568,
+			"ratingCount": 3569,
 			"publishTime": "2021-02-01 00:00:00",
 			"isbn": "9787556125913",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=c51324f0722dd399c51f4c8"
@@ -6627,7 +6627,7 @@
 			"publisher": "人民邮电出版社",
 			"translator": "傅小兰 等",
 			"publicRating": 9,
-			"ratingCount": 2081,
+			"ratingCount": 2082,
 			"publishTime": "2022-08-01 00:00:00",
 			"isbn": "9787115581495",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=631324c0813ab735bg01382c"
@@ -6915,7 +6915,7 @@
 			"publisher": "人民邮电出版社",
 			"translator": "",
 			"publicRating": 9.1,
-			"ratingCount": 4420,
+			"ratingCount": 4421,
 			"publishTime": "2021-06-01 00:00:00",
 			"isbn": "9787115564481",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=3d4322207265c45f3d40a55"
@@ -7190,7 +7190,7 @@
 			"publisher": "",
 			"translator": "张贝",
 			"publicRating": 7.6,
-			"ratingCount": 2343,
+			"ratingCount": 2344,
 			"publishTime": "2024-12-26 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d1732010813ab983cg012120"
@@ -7422,7 +7422,7 @@
 			"publisher": "",
 			"translator": "钟书峰",
 			"publicRating": 9.1,
-			"ratingCount": 4901,
+			"ratingCount": 4904,
 			"publishTime": "2024-04-01 00:00:00",
 			"isbn": "",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=d8832880813ab8b0eg012786"
@@ -7446,7 +7446,7 @@
 			"publisher": "译林出版社",
 			"translator": "孙仲旭",
 			"publicRating": 9,
-			"ratingCount": 17208,
+			"ratingCount": 17210,
 			"publishTime": "2013-10-01 00:00:00",
 			"isbn": "9787544741835",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=4be320905b94534becfd24b"
@@ -7502,7 +7502,7 @@
 			"publisher": "译林出版社",
 			"translator": "李贻琼",
 			"publicRating": 8.9,
-			"ratingCount": 6350,
+			"ratingCount": 6351,
 			"publishTime": "2022-08-01 00:00:00",
 			"isbn": "9787544791083",
 			"deepLink": "https://weread.qq.com/book-detail?type=1&v=fde32160813ab70e3g011eee"
@@ -8053,6 +8053,582 @@
 		}
 	],
 	"notes": [
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "谁能想到生物的两侧对称，是写出一首好诗的必要条件？但它的确是创造出莎士比亚道路上的一块重要踏脚石。利用智力测试决定进化方向的问题在于，它完全忽略了这些具有里程碑意义的重要发现。相反，它浪费了宝贵的精力，来测量一种直到数百万年（人类出现）之后，才会具有重要意义的属性",
+			"createTime": "2026-12-24T08:58:32"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "从单细胞生物到人类的进化过程，真正的踏脚石并非提升智力水平，而是多细胞化和两侧对称等与智力毫无关系的突破。",
+			"createTime": "2026-12-24T08:58:16"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "那么，你应该采取什么策略，才能将单细胞生物一直培育成具有人类智力水平的生物？我们希望给你提供一个思路清晰、直指核心的方法——对单细胞生物进行智力测试！",
+			"createTime": "2026-12-24T08:57:00"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "在每一个案例中，我们都会首先展示传统的、基于目标的探索和发现的观点是如何反过来阻碍了人类的进步，然后强调非目标性思维如何以全新的视角重塑已有的假设。",
+			"createTime": "2026-12-24T08:52:54"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "以至于我们倾向于认为生物的进化和人类的创新都是由目标驱动的。",
+			"createTime": "2026-12-24T08:50:20"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "想到达非凡之地，我们必须对多条道路敞开怀抱，不执着于明悉这些道路最终会抵达何方。图片孵化器网站的实验表明，这样一个完全开放式的系统是可行的。",
+			"createTime": "2026-12-24T08:49:53"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "更好的方法是把图片孵化器网站看成一个踏脚石收集器，它收集的踏脚石能够创造出发现更多踏脚石的可能性。",
+			"createTime": "2026-12-24T08:49:13"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "想想看，我们生活的世界，远比一盘棋局复杂，所以欺骗无处不在。我们需要正视的一个真理是，如若无法克服一定程度的欺骗，我们就不可能取得任何伟大的成就。",
+			"createTime": "2026-12-24T08:28:13"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "换句话说，通往自由的踏脚石，是变得更不自由。",
+			"createTime": "2026-12-24T08:00:16"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "为何目标函数不能表明人们正朝着正确的方向前进呢？这是因为，目标函数（或任何衡量进步的其他标准）必然是不完美的，毕竟这些衡量标准的提出者是不完美的人类。",
+			"createTime": "2026-12-24T07:51:06"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "计算机科学和最优化理论(optimization theory)的一个术语，这种衡量标准通常被称为“目标函数”(objective function)。这个术语中包含了“目标”一词也并不奇怪，",
+			"createTime": "2026-12-24T07:50:45"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "假使我们设定了“高大上”的目标，那么预测踏脚石的方位将变得尤为困难。",
+			"createTime": "2026-12-24T07:50:19"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第四章 目标是错误的指南针",
+			"text": "从某种意义上说，人类面临的现状是：我们被放逐在未知的踏脚石上，只能依赖人类头脑的洞察力作为指引。尽管人类的智慧是一种强大的搜索力量，但不管我们如何聪慧，都很难看到一步之外的未来。",
+			"createTime": "2026-12-24T07:50:11"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第三章 繁育艺术的艺术",
+			"text": "这就意味着，如果我们将某张图片设定为目标，就绝对不可能将其培育出来。",
+			"createTime": "2026-12-24T07:43:50"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第三章 繁育艺术的艺术",
+			"text": "网站用户培育出的图片，激起了我们的好奇心，即使有了全新的人造DNA，我们也还没有意识到，这些图片会变得如此生动且富有内涵。",
+			"createTime": "2026-12-24T07:40:52"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第三章 繁育艺术的艺术",
+			"text": "但真正令人惊讶的是，用户培育出的令他们最满意的图片，往往并非他们最初设定的目标。",
+			"createTime": "2026-12-24T07:35:11"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第三章 繁育艺术的艺术",
+			"text": "我不会追随小路的方向，而是前往无人踏足之地，留下自己的足迹。——莫瑞尔·史多德(Muriel Strode)，《风中的野花》",
+			"createTime": "2026-12-24T06:02:00"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第三章 繁育艺术的艺术",
+			"text": "如果你一次又一次地重复这个过程，不停地点击自己喜欢的图片，让它们“繁育”出新的图片，那么经过多次迭代之后，最终生成的图片，将反映出你在这个过程中选择偏好的演变，就像马匹反映出饲养员的喜好那样。遗传艺术的游戏本身充满了乐趣，因为它将允许你探索从未想象过的许多可能性。",
+			"createTime": "2026-12-24T06:01:58"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第三章 繁育艺术的艺术",
+			"text": "了解动物繁育的过程，能够帮助我们理解遗传艺术。想象一下，如果你是一群马的饲养员，就可以决定让哪些公马与哪些母马交配，再等上11个月，你就拥有了一群新生的小马。",
+			"createTime": "2026-12-24T06:01:58"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "无论是成功的事业还是爱情，都有充分的证据表明，在诸多最伟大的成功事迹中，盲目地坚持最初的目标并不会带来伟大的成就。在所有这些成功的故事中，人们愿意听从偶然性的召唤，追随激情或奇思妙想，而不是那些合乎逻辑的目标。",
+			"createTime": "2026-12-24T04:01:18"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "生产速食米饭和销售玩具等。后来新成立的玩具和游戏部门的经理今西纮史(Hiroshi Imanishi)雇用了一群业余工匠，利用周末的空闲时间，尝试开发一些头脑风暴类的产品。",
+			"createTime": "2026-12-24T01:39:51"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "每个人都有权追随人生的激情所在，即使它们偏离了最初的计划，或与最初的目标相冲突。因为改变方向的勇气，有时也会带来意想不到的丰厚回报。",
+			"createTime": "2026-12-23T22:30:21"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "因为没有人确切地知道，哪些踏脚石会催生最伟大的发现，所以我们最不应该做的事情，就是阻止其他人去探索被我们忽视的踏脚石——谁知道他们会发现什么？",
+			"createTime": "2026-12-23T22:29:09"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "但这种“浪费”已经超越了其看似肤浅的表象，带来了更深层次的价值，它们反映了一个事实：我们不知道哪些踏脚石可能会带来有趣的成果。这些人愿意将他们宝贵的生命，投入我们大多数人完全忽视的踏脚石上",
+			"createTime": "2026-12-23T22:25:26"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "成长期的儿童需要时间来自由探索，不需要成人为他们设定特定的任务或目标[插图][插图]。",
+			"createTime": "2026-12-23T22:25:02"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "你或许也曾听说过约瑟夫·赫舍(Joseph Herscher)，他把大部分时间花在建造复杂的鲁布·戈德堡机械[插图](RubeGoldberg machines)上。这些新奇的小东西，除了看着有趣之外，没有任何实际的必要性[插图]。",
+			"createTime": "2026-12-23T22:24:50"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "与职业选择不同，每个人选择的爱好，往往不是因为一些长期的宏伟计划，而只是出于个人的喜好。",
+			"createTime": "2026-12-23T22:23:48"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "计划外的事情，往往就是命运最好的安排。至",
+			"createTime": "2026-12-23T22:23:39"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "曲折的爱情故事往往表明，最好的结果，不需要通过费尽心思的努力也能实现。",
+			"createTime": "2026-12-23T22:23:00"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "正如D.H.劳伦斯[插图](D.H.Lawrence)所说：“那些埋头寻找爱的人，只会表现出他们自己缺爱的本质，缺爱之人永远找不到爱。只有拥有爱的人，才能找到爱，而且他们从来不需要去寻找爱。”",
+			"createTime": "2026-12-23T22:22:29"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "恰恰因为带来最伟大成果的踏脚石是未知的，所以不试图寻找特定的东西，往往会带来最令人兴奋的发现（或自我发现）",
+			"createTime": "2026-12-23T22:21:57"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "诸如志愿服务、加入俱乐部等与其他人或团体的常规接触行为，很可能会增加客户获得意外职业经历的机会。[插图]",
+			"createTime": "2026-12-23T22:21:31"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "这些成功人士都对偏离既定的道路保持了开放的态度。他们大获成功的秘诀，似乎是愿意在感觉到对的苗头时，做出彻底的改变，而不是盲目地忠诚于最初的目标。",
+			"createTime": "2026-12-23T22:21:18"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "实际上反映了一个更广泛的文化传统：在人生目标的选择上，追随本心似乎比追求实际更愚蠢。",
+			"createTime": "2026-12-23T22:20:37"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "德普不仅娶了乐队贝斯手的妹妹为妻，还通过身为化妆师的妻子的人脉，获得了演艺圈的工作机会[插图]。回过头看，如果德普最初的梦想不是成为一名摇滚歌星，他最终可能永远都不会成为一位名动全球的成功演员。",
+			"createTime": "2026-12-23T22:19:16"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "德普只是坚持了他想成为摇滚巨星的梦想，同时对其他可能的机会保持了开放的态度。",
+			"createTime": "2026-12-23T22:19:02"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "我们在进入一个充满不确定性的世界时，不时地顺应偶然性，遵从它的指引，也不见得是坏事。",
+			"createTime": "2026-12-23T22:18:26"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第二章 无目标者的胜利",
+			"text": "在你规划之际，生活已悄然前行。——约翰·列侬(John Lennon)",
+			"createTime": "2026-12-23T22:17:04"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "我们因过分执迷于目标而错失良多。",
+			"createTime": "2026-12-23T22:16:01"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "我们的世界充斥着为了获得成功而设置的各色目标和衡量标准，这使我们的生活变得机械化，压抑了我们的生活热情，但通往幸福和成功还有其他途径。",
+			"createTime": "2026-12-23T22:15:39"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "不难发现，一些伟大的想法从未成为任何人的目标。摇滚乐的灵感源于爵士乐、布鲁斯蓝调、福音和乡村音乐。在某种程度上，上述音乐流派都充当了摇滚乐的踏脚石，但没有人试图去发现摇滚乐，因为无人知道其有没有存在的可能。",
+			"createTime": "2026-12-23T22:14:32"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "事实证明，成功的衡量标准——用于判断我们是否朝着正确的方向前进——往往具有欺骗性，因为它阻碍了发掘必不可少的真正的踏脚石。",
+			"createTime": "2026-12-23T22:14:19"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "一旦真空管被发明出来，离计算机的发明便很近了，你只需要发掘出两者之间的联系。那么问题来了，谁有本事能提前想到这一点呢？",
+			"createTime": "2026-12-23T22:13:28"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "由此可见，带有踏脚石性质的物件和最终产品并不相像，比如真空管不会让人们一下子就联想到计算机。",
+			"createTime": "2026-12-23T22:13:13"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "因此，尽管真空管是计算机发明道路上的一大关键踏脚石，却几乎没有人能预见它的作用。事实上，如果你活在1750年，目标是制造某种计算机，你绝不会想到要先发明真空管。",
+			"createTime": "2026-12-23T22:13:06"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "实现宏图大业的最佳道路——通往充满创意但虚幻的目标或实现无限抱负的最实在途径，就是压根不设立目标。",
+			"createTime": "2026-12-23T22:12:26"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "当最伟大的成就被设定为目标时，其实现的可能性就近乎渺茫了。",
+			"createTime": "2026-12-23T22:12:14"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "目标设置得足够适度，它就会起到积极作用；反之，目标越“高大上”，情况就越复杂。",
+			"createTime": "2026-12-23T22:12:09"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "在这个满是电脑的大房间被人踏足之前，没有人知道那里会存在何种可能性，你得在出发之前先参观一番。",
+			"createTime": "2026-12-23T22:10:59"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "你最可能描绘出的图像，取决于你已经浏览过的房间区域。如果你从未见过水彩画，就不太可能突然间创作出它。从某种意义上说，自古以来人类文明的发展过程，就是不断探索这个房间的过程，我们探索得越多，就越清楚创造发明的可能性。你对这个房间探索得越多，就越能明白接下来该去往何处。通过这种方式，艺术家在创作时，恰恰就是在存储了所有具备可能性图像的大空间中，寻找一些特殊或异常美丽的事物。他们在房间里探索得越多，成功的可能性也就越大。",
+			"createTime": "2026-12-23T22:10:19"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "我们可以认为，画出一幅杰作本质上是在所有具备可能性的作品集合中将其发现，好比我们在一切可能性中，搜寻想要的那个“唯一”，即我们所谓的“目标”。",
+			"createTime": "2026-12-23T21:58:38"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "对于此类“高大上”的梦想，“目标”能提供的保证就有些无力了。",
+			"createTime": "2026-12-23T21:58:01"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "如你登录一个婚恋网站，你首先得知道自己想要什么类型的人，心仪什么样的对象，这样才能描述你“想找什么样的人”。再比如你是一名大学新生，你首先得了解自己的专业，以便对该专业的知识体系产生清晰的认知，然后再学习掌握。",
+			"createTime": "2026-12-23T21:54:44"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "有时候，改变世界最好的方法，就是不要试图去改变它——也许你已经意识到，最好的点子往往都是偶然所得。让我们先看看，如今大多数人往往是通过怎样的方式获得成功的。",
+			"createTime": "2026-12-23T21:53:40"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "如果我们所做的每件事，都被看作实现一个或另一个目标的踏脚石，那么充满乐趣去探索的机会就被剥夺了。",
+			"createTime": "2026-12-23T21:52:26"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "或许在某些时候，“目标”能为我们提供生活的意义或方向，但它同样限制了我们的自由，成为禁锢我们探索欲望的牢笼。",
+			"createTime": "2026-12-23T21:52:20"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "因为若是从一开始，便有一座座整齐划一的里程碑来持续引导世界的走向，宛如发条钟表走时一般固定且可靠的话，人们绝对能感到极大的安全感。",
+			"createTime": "2026-12-23T21:51:45"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "我们都很少质疑的是，用目标来框定我们所有的价值追求，是否合理？你敢不敢想象一下没有太多目标，甚至是压根没有目标的生活？这样的生活，有没有好处？",
+			"createTime": "2026-12-23T21:49:10"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "杂志架上琳琅满目的标题便会提醒你：或许你该跳个槽、减减肥、开个公司、找对象约个会、升个职、换身行头、赚个小几百万、买个房或卖个房，或打通某个电子游戏。",
+			"createTime": "2026-12-23T21:49:01"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "想象一下，每天一觉醒来，不用去琢磨今天该干点儿什么，你有过这样的体验吗？",
+			"createTime": "2026-12-23T21:47:08"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "第一章 对目标的质疑",
+			"text": "现在，在亚哈的心里，他稍稍意识到了这一点，即：我所有的手段都是理智的，我的动机和目标则是疯狂的。——赫尔曼·麦尔维尔(Herman Melville)，《白鲸》",
+			"createTime": "2026-12-23T21:47:01"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "中文版推荐序",
+			"text": "多样性不是竞争的产物，是逃避竞争的产物。懂得这个道理，本篇序言一开头提到的那个假设的部长，他要做的恰恰是减少一些竞争，取消无谓的考核，用减少内卷换取增加多样性，用自由发展取代顶层设计，营建更宽松的环境……",
+			"createTime": "2026-12-23T21:45:33"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "中文版推荐序",
+			"text": "然而转变是有条件的。要让人们敢于追求新奇、有趣，最起码得有点余闲和余钱才行。",
+			"createTime": "2026-12-23T21:45:19"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "中文版推荐序",
+			"text": "后发优势使它们不用踩踏脚石就知道飞机、微波炉和计算机是怎么回事儿，它们便可以确立明确的目标。这样的发展方式速度虽快，但是也在无形中限制了它们——它们不太擅长寻找踏脚石。",
+			"createTime": "2026-12-23T21:45:06"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "中文版推荐序",
+			"text": "如果你一开始就认准了想要得到一个什么样的珍宝，你就不会得到珍宝；最终得到珍宝的人，只是一直在寻找下一块踏脚石……他们得到的都是意想不到的珍宝。",
+			"createTime": "2026-12-23T21:44:48"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "中文版推荐序",
+			"text": "没错，真正能把追求新奇、有趣坚持到底的，都不是一般人。他们不会在中途沉迷，始终能看见下一块踏脚石，成就和实用性早晚会随之而来。",
+			"createTime": "2026-12-23T21:44:42"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "中文版推荐序",
+			"text": "而只要他眼界够高，他迟早会发现世界上还有很多比打游戏更新奇、更有趣的东西，比如自己编程、自己制作游戏，最后他会发现搞科研更新奇、更有趣……",
+			"createTime": "2026-12-23T21:43:50"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "中文版推荐序",
+			"text": "请注意，这可不是说人生就应该漫无目的、随波逐流。新奇性搜索算法不预设具体目标，但是它有价值观的指引，这个价值观就是新奇和有趣。只要你每次都选择更新奇和更有趣的方向，你就不会是平凡的。",
+			"createTime": "2026-12-23T21:43:34"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "中文版推荐序",
+			"text": "因此，如果你一开始就向着一个明确的目标努力，你就走不远。目标会窄化你的探索范围。对伟大事业来说，目标具有误导性。",
+			"createTime": "2026-12-23T21:42:49"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "中文版推荐序",
+			"text": "一个原因便是求新就意味着求复杂。简单的方案总是先出现，等你把简单的方案都尝试过之后还要新的，出来的就一定是更复杂的方案。复杂意味着掌握更多的信息，掌握信息多意味着更高级，也就更容易解决问题。",
+			"createTime": "2026-12-23T21:42:36"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "中文版推荐序",
+			"text": "如果路线已经近在眼前，你当然可以设立目标、制定计划，多花点钱加速进行。但是真正的伟大突破是不能计划的。",
+			"createTime": "2026-12-23T21:39:06"
+		},
+		{
+			"bookId": "3300061236",
+			"bookTitle": "为什么伟大不能被计划",
+			"bookCover": "https://cdn.weread.qq.com/weread/cover/22/cpplatform_wfdzhk1dx7ig9aep4gagof/t6_cpplatform_wfdzhk1dx7ig9aep4gagof1686304376.jpg",
+			"chapter": "中文版推荐序",
+			"text": "当你考察科技史时，你会发现伟大的创造几乎都是由一些谁也想不到的人，在谁也没计划的领域中做出来的。比尔·盖茨迎合极客打游戏的需求普及了个人电脑；硅谷的一个车库里诞生了谷歌；埃隆·马斯克起家是在网上支付领域，最后却推出了SpaceX和特斯拉。",
+			"createTime": "2026-12-23T21:38:45"
+		},
 		{
 			"bookId": "44026191",
 			"bookTitle": "纳瓦尔宝典",
@@ -28188,6 +28764,470 @@
 			"chapter": "第二章 战争中的日本人",
 			"text": "在日军偷袭珍珠港以前，“精神终将战胜物质”这一信条就已深入人心。",
 			"createTime": "2026-04-14T06:38:40"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "对未来不明确的乐观主义可能持久吗？",
+			"text": "没有计划的进步就叫“演化”。达尔文写道：生命就算没有准备，也会自己“演化”。每个生命都只是某些有机体随机变异的结果，而最佳版本会在最后胜出。",
+			"createTime": "2026-12-23T21:36:15"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "对未来不明确的乐观主义可能持久吗？",
+			"text": "对未来明确的乐观主义可以使你创造出你想要的未来。对未来明确的悲观主义可以对已经存在的东西进行复制，毫无新意。",
+			"createTime": "2026-12-23T21:35:59"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "自由主义者通常会说是繁杂的规则限制了生物技术的发展，情况的确如此，但是不明确的乐观可能会对未来生物技术的发展构成更大的挑战。",
+			"createTime": "2026-12-23T21:35:03"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "生物技术之所以困难是因为身体不是我们设计的，而且我们越是了解自己的身体，就越是发现身体真是太复杂了。",
+			"createTime": "2026-12-23T21:34:53"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "但是，为了得到更有利的保险合同，我们似乎已经放弃了对长寿秘密的研究。目前有关人类寿命的知识已经使人们意识到生死是自然的事情。今天，社会中流传着以下两点看法：死亡不可避免，而且随机发生。",
+			"createTime": "2026-12-23T21:34:13"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "诺齐克反对罗尔斯的公平概念“模型”：对于他来说，任何自愿交换的行为都应该被允许，任何社会模型都不可能一成不变，不可能通过强制手段维护公平。他和罗尔斯一样，对好的社会没有具体的概念，因为他们都只专注于过程。",
+			"createTime": "2026-12-23T21:16:21"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "罗尔斯的《正义论》以著名的“无知之幕”开篇：对于任何了解世界真实状况的人来说，公平政治的推论是不成立的。",
+			"createTime": "2026-12-23T21:16:06"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "在平等主义的左倾思想上，罗尔斯关注的问题是公平和分配；在自由主义的右倾思想上，诺齐克关注的是个人自由最大化。他们都相信人类可以和平相处，因此与古代哲学家的悲观思想不同，他们都是乐观主义者。然而，与斯宾塞或马克思不同，罗尔斯和诺齐克都是不明确的乐观主义者：他们对未来没有任何具体的规划。",
+			"createTime": "2026-12-23T21:15:47"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "在20世纪后半叶，迷茫的哲学成为前沿思潮。",
+			"createTime": "2026-12-23T21:15:32"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "而现代大多数哲学家都变得乐观了。19世纪的哲学家从思想右倾的赫伯特·斯宾塞到保持中立的黑格尔，再到左倾的马克思，都相信进步的力量。（想想前文中马克思和恩格斯对资本主义科技胜利的赞扬。）",
+			"createTime": "2026-12-23T21:15:00"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "古代世界的哲学是悲观的：柏拉图、亚里士多德、伊壁鸠鲁和卢克莱修都接受人性潜力应该受到严格限制之说。唯一的问题是怎样坦然接受我们的悲剧命运。",
+			"createTime": "2026-12-23T21:14:52"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "不单单是选举过程——政府的性质也已经变得不明确了。政府过去有能力协调解决复杂的问题，如原子能武器和月球探索。而经过40年目的不明的缓慢前行，政府现在的作用只是提供保险；我们对重大问题的解决方法就是国家医疗保险、社会保障，和一系列让人眼花缭乱的失业救济项目。",
+			"createTime": "2026-12-23T21:13:55"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "。统计学家纳特·希尔弗对选举结果预测的准确度令人惊讶",
+			"createTime": "2026-12-23T21:09:59"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "在这样的循环中，人们都不知道拿钱在实体经济中做什么。但是在一个未来不明确的世界中，人们就是喜欢无限的可选择性；钱比其他任何用钱能得到的东西更有价值。",
+			"createTime": "2026-12-23T21:09:47"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "而一旦他们到了高盛，就会发现金融界每件事都不明确。你仍然会乐观，因为你渴望成功，但是根本问题在于市场具有随机性。你无法明确地或实质地了解任何事情，而且多样化变得极其重要。",
+			"createTime": "2026-12-23T21:07:04"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "当今的世界——对未来不明确却很乐观",
+			"text": "金融其实是不明确思想的集中体现，因为只有人们不知如何赚钱时，才会想到去搞金融。",
+			"createTime": "2026-12-23T21:05:04"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "你能掌控自己的未来吗？",
+			"text": "马尔科姆·格拉德威尔说，如果你不了解比尔·盖茨幸运的生活环境，你就不能明白比尔·盖茨的成功：他成长在一个生活优越的家庭，所上的私立学校配有电脑实验室，童年好友是保罗·艾伦。",
+			"createTime": "2026-12-23T21:04:34"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "你能掌控自己的未来吗？",
+			"text": "一个对未来不明确的乐观主义者只知道未来会越来越好，却不知道究竟有多好，因此不去制订具体计划。他想在未来获利，但是却认为没有必要制订具体规划。",
+			"createTime": "2026-12-23T21:03:57"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "你能掌控自己的未来吗？",
+			"text": "甚至经济大萧条都没有阻碍美国的前进，美国被视为高瞻远瞩的乐观主义者的聚集地。",
+			"createTime": "2026-12-23T21:03:01"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "你能掌控自己的未来吗？",
+			"text": "每一代富有创造力和远见的人都胜过前一代。",
+			"createTime": "2026-12-23T21:02:53"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "你能掌控自己的未来吗？",
+			"text": "局外人着迷于中国内部的巨大财富，但是他们没有注意到，富有的中国人正努力把自己的财产转移出国，贫穷一些的则能省就省，以求储备充足。中国各阶层人士都对未来严阵以待。",
+			"createTime": "2026-12-23T20:59:29"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "你能掌控自己的未来吗？",
+			"text": "有些人认为未来比现在更好，有些人认为未来比现在更糟。乐观的人迎接未来，悲观的人害怕未来。这些可能性组合成四种观点。",
+			"createTime": "2026-12-23T20:57:18"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "你能掌控自己的未来吗？",
+			"text": "与其不知疲倦地工作，最终却只把自己变得毫无特色，不如努力培养实力，以求独霸一方。",
+			"createTime": "2026-12-23T20:56:46"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "你能掌控自己的未来吗？",
+			"text": "与其努力成为一个各方面都一知半解的庸才，还美其名曰“全能人才”，一个目标明确的人往往会选择一件最该做的事，并专心去做好这一件事。",
+			"createTime": "2026-12-23T20:56:37"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "你能掌控自己的未来吗？",
+			"text": "把未来看成不确定的态度正好可以解释当今世界功能失调的原因，就是把过程看得比实质重要：当人们缺少具体的实施计划，他们就会依照惯例，尽量把多种选择组合起来。",
+			"createTime": "2026-12-23T20:56:16"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第6章 成功不是中彩票",
+			"text": "拉尔夫·瓦尔多·爱默生捕捉到了这种社会思潮，他写道：“浅薄的人才会相信运气和境遇……强者只相信因果。”",
+			"createTime": "2026-12-23T20:05:06"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "建立垄断企业的方法",
+			"text": "所以如果你准备扩张到相邻市场，不要“破坏”，要尽可能地躲开竞争。",
+			"createTime": "2026-12-23T20:03:11"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "建立垄断企业的方法",
+			"text": "破坏还会吸引注意力：破坏者到处找麻烦，最终会惹上麻烦。搞破坏的孩子会被带到校长办公室，而破坏性企业通常会选择打不赢的仗打。",
+			"createTime": "2026-12-23T20:02:36"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "建立垄断企业的方法",
+			"text": "硅谷迷上了“破坏”。“破坏”是指一家公司可以用科技创新低价推出一种低端产品，然后逐步对产品做出改进，最终取代现存公司用旧科技生产的优质产品。",
+			"createTime": "2026-12-23T20:01:57"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "建立垄断企业的方法",
+			"text": "，因为买家会往卖家多的地方去，而卖家也会往买家多的地方来。",
+			"createTime": "2026-12-23T19:59:49"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "建立垄断企业的方法",
+			"text": "比如曾出现的比尼宝宝（一种玩具）热。垄断了比尼宝宝的交易后，eBay并没有直接跳到跑车或工业二手货上，而是依旧迎合小型收藏家，一直到它成为人们最信赖的可以交易任何物品的网上交易市场",
+			"createTime": "2026-12-23T19:59:19"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "建立垄断企业的方法",
+			"text": "之后亚马逊有两个选择：增加读书人的数量，或是扩大到相近的市场。他们选择了后者，并且从最相近的光盘、影像和软件市场开始，然后继续增加种类直到成为世界级的“综合商店”。",
+			"createTime": "2026-12-23T19:58:50"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "建立垄断企业的方法",
+			"text": "一个初创企业完美的目标市场是特定的一小群人，而且几乎没有其他竞争者与你竞争。任何大的市场都是错误选择，",
+			"createTime": "2026-12-23T19:58:10"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "建立垄断企业的方法",
+			"text": "比起千方百计地引起上百万散居各地的人的注意，赢得数千个确实需要我们产品的人的青睐要容易得多。",
+			"createTime": "2026-12-23T19:58:00"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "建立垄断企业的方法",
+			"text": "有了这次教训，我们把目光锁定在eBay的拍卖交易上，而且取得了首次成功。",
+			"createTime": "2026-12-23T19:57:54"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "建立垄断企业的方法",
+			"text": "如果你认为自己起步的市场可能太大，那就一定是太大了。",
+			"createTime": "2026-12-23T19:57:39"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断企业的特征",
+			"text": "它的生产规模很大，足以主导原料的市价。",
+			"createTime": "2026-12-23T19:55:51"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断企业的特征",
+			"text": "许多公司都想效仿苹果：花钱做广告，开品牌店，使用奢华的材料，做幽默的主题演讲，设定高价格，甚至模仿它的简约设计。但是这些表面光鲜却没有强大的内在实质支持的科技根本不起作用。",
+			"createTime": "2026-12-23T19:55:25"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断企业的特征",
+			"text": "一家公司最显而易见的垄断是对自己品牌的垄断，因此打造一个强势品牌是形成垄断的有力方式。当今最强势的科技品牌是苹果：像iPhone和MacBook那样的产品，具有吸引人的外观、精心挑选的材质、时尚的简约设计、对消费者体验的细心调查、无所不在的广告、优质产品该有的价格和乔布斯的个人魅力，这些都使苹果打造出了属于自己的品牌。",
+			"createTime": "2026-12-23T19:55:13"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断企业的特征",
+			"text": "垄断企业越大越强：开发一项产品的固定成本（设计、管理、办公地点）需要更高的销量来分摊。软件开发就享有非常大的规模经济效应，因为如果只是对产品重复生产，边际成本趋近于零。",
+			"createTime": "2026-12-23T19:54:43"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断企业的特征",
+			"text": "就是为什么成功的网络企业很少像工商管理硕士一样为了开公司而开公司，他们最初的市场很小，小到看上去根本不像一次商机。",
+			"createTime": "2026-12-23T19:54:34"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断企业的特征",
+			"text": "网络效应使一项产品随着越来越多的人使用变得更加有用。例如，如果你所有的朋友都用Facebook，那你注册个Facebook账号就有意义。而如果你只是单方面用一个与众不同的网络社交工具，那就显得奇怪了。",
+			"createTime": "2026-12-23T19:53:43"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断企业的特征",
+			"text": "不同于只能储存10万本书的零售书店，它不需要储存任何实体书——只要在顾客下单后从供应商那里得到书就行。这种对库存量的改进收到很好的效果，以致Barnes&Noble（巴诺书店，美国最大的实体书店）在亚马逊上市的前三天提起诉讼——称亚马逊不是个“书店”，而是“图书掮客”。",
+			"createTime": "2026-12-23T19:53:01"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断企业的特征",
+			"text": "要做出10倍改进，最明确的方法就是创造全新的事物。如果你在一个领域创造了前所未有的有价值的事物，理论上，公司价值就会无限增长。例如能安全消除睡眠需求的药物，或是秃顶的治疗方法，都会支撑起一家垄断公司。",
+			"createTime": "2026-12-23T19:52:36"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断企业的特征",
+			"text": "一般而言，专利技术在某些方面必须比它最相近的替代品好上10倍才能拥有真正的垄断优势",
+			"createTime": "2026-12-23T19:52:23"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "垄断企业的特征",
+			"text": "每个垄断企业都有自己的特色，但是它们通常会综合以下几个特点：专利技术、网络效应、规模经济以及品牌优势。",
+			"createTime": "2026-12-23T19:51:57"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第5章 后发优势",
+			"text": "10年之后，你的公司还能存在吗？仅凭数字不能告诉你答案：你必须认真思考公司的本质特征。",
+			"createTime": "2026-12-23T19:51:15"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第5章 后发优势",
+			"text": "星佳很早就在虚拟农场软件上获得优势，而且自称有“心理引擎”可以严格测评新版本的受欢迎程度，但是它们最后破产了，原因和每个好莱坞制片厂一样：你怎么能确定你创造的流行文化可以一直满足变幻无常的观众口味？（没人知道。）",
+			"createTime": "2026-12-23T19:51:07"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第5章 后发优势",
+			"text": "热衷于量化的人痴迷于周活跃用户、月收益目标和季度收入报告。但是，你虽然可以得到这些数字，却忽视了更深层、更难量化的问题，而这些问题会威胁你公司的持久性。",
+			"createTime": "2026-12-23T19:50:42"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第5章 后发优势",
+			"text": "这种对未来利润的看重即使在硅谷也违反常理。一个公司要想有价值，不但必须成长，还必须能持续发展，但是许多企业家只看到短期发展。",
+			"createTime": "2026-12-23T19:43:15"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第5章 后发优势",
+			"text": "现在PayPal公司继续以每年15%的速度增长，折现率也比10年前要低，而现在看来公司的大部分价值都来自2020年甚至之后。",
+			"createTime": "2026-12-23T19:42:33"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第5章 后发优势",
+			"text": "科技公司则走相反的道路——通常是开始几年亏损。因为创造有价值的东西需要时间，所以收益延迟。一家科技公司的大部分价值都会在未来至少10～15年得到体现。",
+			"createTime": "2026-12-23T19:42:13"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第5章 后发优势",
+			"text": "夜总会和餐馆就是典型的例子：成功者今天可能收入不菲，但是现金流可能会在几年之内减少，因为顾客总会选择更新更潮的地方去消费。",
+			"createTime": "2026-12-23T19:42:04"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "第5章 后发优势",
+			"text": "2012年，纽约时报刚赚了1.33亿美元，而推特处于亏损状态。那么，怎么解释推特公司的高溢价呢？答案是现金流。这听上去很奇怪，因为纽约时报是赢利的，而推特是亏损的。但是一个企业成功与否要看它在未来生成现金流的能力。投资者认为推特在之后的10年中可以获得垄断利润，而报纸的垄断时代却会结束。",
+			"createTime": "2026-12-23T17:08:39"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "战争与和平",
+			"text": "他仗着勃勃之勇气与天命之雄心，罔顾不测之凶险，拼着血肉之躯奋然和命运、死神与危机挑战。这全为了小小一块弹丸之地！真正的伟大，并不只是肯为轰轰烈烈之大事奋斗，而是肯为区区草芥力争一份荣耀。对于哈姆雷特，伟大是肯为了微不足道的理由抗争：每个人都会为重要的事进行斗争；而真正的英雄把他们个人的荣誉看得更重要，即使事情不重要，他们也会一争到底。",
+			"createTime": "2026-12-23T16:46:33"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "战争与和平",
+			"text": "有时你不得不投入战斗。需要的时候，你不仅要战斗，还必须得赢，没有中间选择：要么和风细雨润物无声，要么暴风骤雨速战速决。",
+			"createTime": "2026-12-23T16:46:11"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "战争与和平",
+			"text": "我们公司的一个工程师甚至为达到这个目的还设计了一枚炸弹；在一次会议上他展示了炸弹的图解，头脑还算冷静的人制止了这个计划，说他是极度缺乏睡眠。",
+			"createTime": "2026-12-23T16:12:49"
+		},
+		{
+			"bookId": "566431",
+			"bookTitle": "从0到1：开启商业与未来的秘密",
+			"bookCover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/431/566431/t6_566431.jpg",
+			"chapter": "战争与和平",
+			"text": "埃隆·马斯克的X.com公司就紧跟我们的脚步：",
+			"createTime": "2026-12-23T16:12:32"
 		},
 		{
 			"bookId": "566431",
@@ -58351,11 +59391,11 @@
 		}
 	],
 	"stats": {
-		"totalReadTime": 857871,
-		"readDays": 383,
-		"readBooks": 178,
+		"totalReadTime": 863733,
+		"readDays": 384,
+		"readBooks": 179,
 		"finishedBooks": 29,
-		"noteCount": 9587,
+		"noteCount": 9756,
 		"preferTimeWord": "偏好白天阅读",
 		"preferCategoryWord": "偏好阅读文学",
 		"preferCategory": [
@@ -59679,6 +60719,10 @@
 			{
 				"date": "2026-12-22",
 				"seconds": 1710
+			},
+			{
+				"date": "2026-12-23",
+				"seconds": 5862
 			}
 		]
 	},
@@ -59691,6 +60735,6 @@
 			"cover": "https://wfqqreader-1252317822.image.myqcloud.com/cover/721/36557721/s_36557721.jpg"
 		}
 	},
-	"generatedAt": "2026-12-23T15:53:44.713Z",
+	"generatedAt": "2026-12-24T15:48:07.281Z",
 	"isMock": false
 }
